@@ -1,3 +1,4 @@
+
 # FinTrack – Personal Finance Management Application
 
 ## 1. Project Overview
@@ -64,30 +65,30 @@ The main objective of this project is to provide a simple and user-friendly plat
 | ODM | Mongoose |
 | Authentication | JWT, bcryptjs |
 | Email Service | Nodemailer |
-| Development Tools | VS Code, Git, GitHub, CodeZero |
+| Development Tools | VS Code, Git, GitHub, Code0 |
 
 ## 4. Application Architecture
 
 FinTrack follows a client-server architecture.
 
-**Frontend Layer**
+### Frontend Layer
 - Built using React.js.
 - Provides the user interface.
 - Uses React Router for navigation.
 - Uses Axios to communicate with backend APIs.
 
-**Backend Layer**
+### Backend Layer
 - Built using Node.js and Express.js.
 - Handles authentication and application logic.
 - Provides REST API endpoints.
 - Uses middleware to protect private routes.
 
-**Database Layer**
+### Database Layer
 - MongoDB stores application data.
 - Mongoose manages database models and operations.
 - User, transaction, and budget information are stored separately.
 
-**Authentication Flow**
+### Authentication Flow
 1. User registers with personal details.
 2. Password is hashed before saving.
 3. User logs in using email and password.
@@ -102,6 +103,7 @@ FinTrack/
 ├── client/
 │   ├── public/
 │   ├── src/
+│   │   ├── components/
 │   │   ├── pages/
 │   │   ├── styles/
 │   │   ├── App.jsx
@@ -117,6 +119,15 @@ FinTrack/
 │   ├── routes/
 │   ├── server.js
 │   └── package.json
+│
+├── screenshots/
+│   ├── login.png
+│   ├── register.png
+│   ├── dashboard.png
+│   ├── transactions.png
+│   ├── budgets.png
+│   ├── reports.png
+│   └── profile.png
 │
 ├── .gitignore
 └── README.md
@@ -136,7 +147,7 @@ Install the following before running the application:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/sandhya-4321/FinTrack
+git clone https://github.com/sandhya-4321/FinTrack.git
 cd FinTrack
 ```
 
@@ -214,7 +225,7 @@ Open the local URL displayed by Vite, usually:
 | POST | `/api/transactions` | Add transaction |
 | GET | `/api/transactions` | Get transactions |
 | GET | `/api/transactions/summary` | Get financial summary |
-| DELETE | `/api/transactions/:id` | Delete transaction |
+| DELETE | `/api/transactions/:id` | Delete transactions |
 
 ### Budget APIs
 
@@ -222,7 +233,7 @@ Open the local URL displayed by Vite, usually:
 |---|---|---|
 | POST | `/api/budgets` | Create budget |
 | GET | `/api/budgets` | Get budgets |
-| DELETE | `/api/budgets/:id` | Delete budget |
+| DELETE | `/api/budgets/:id` | Delete budgets |
 
 ## 8. Testing and Validation
 
@@ -238,13 +249,13 @@ The following development checks and manual tests were performed:
 - Budget creation and expense calculations tested.
 - Main application pages tested in the browser.
 
-## 9. CodeZero – AI Development Tool Usage
+## 9. Code0 – AI Development Tool Usage
 
-CodeZero VS Code Extension was used during development to assist with code understanding, project analysis, debugging, and code quality improvements.
+Code0 VS Code Extension was used during development to assist with code understanding, project analysis, debugging, and code quality improvements.
 
 ### Development Activity 1: Project Architecture Review
 
-**How CodeZero helped:**
+**How Code0 helped:**
 - Reviewed the frontend and backend folder organization.
 - Identified the responsibilities of routes, controllers, models, and middleware.
 - Provided recommendations for improving project structure.
@@ -257,7 +268,7 @@ Improved understanding of the application architecture.
 
 ### Development Activity 2: Frontend Code Quality Review
 
-**How CodeZero helped:**
+**How Code0 helped:**
 - Identified ESLint errors and React Hook dependency warnings.
 - Suggested improvements for data-fetching functions.
 
@@ -269,7 +280,7 @@ Frontend lint validation completed successfully.
 
 ### Development Activity 3: UI Styling Review
 
-**How CodeZero helped:**
+**How Code0 helped:**
 - Identified inconsistencies in the Reports and Profile page styling.
 - Highlighted mismatches between CSS class names and imported stylesheets.
 
@@ -281,7 +292,7 @@ Reports and Profile pages displayed correctly.
 
 ### Development Activity 4: Backend and Dependency Review
 
-**How CodeZero helped:**
+**How Code0 helped:**
 - Reviewed backend JavaScript files and dependency configuration.
 - Highlighted areas requiring additional validation and security improvements.
 
@@ -293,7 +304,7 @@ Backend syntax and installed dependencies were verified.
 
 ### Development Activity 5: Security and Improvement Review
 
-**How CodeZero helped:**
+**How Code0 helped:**
 - Identified potential security and validation improvements.
 - Highlighted areas such as API rate limiting, input validation, and error handling.
 
@@ -303,7 +314,37 @@ Reviewed the recommendations and verified that the root `.gitignore` excludes th
 **Outcome:**
 Identified future improvements and protected the local environment configuration from accidental Git tracking.
 
-## 10. Known Limitations and Future Improvements
+## 10. Screenshots
+
+### Login Page
+
+![FinTrack Login Page](screenshots/login.png)
+
+### Register Page
+
+![FinTrack Register Page](screenshots/register.png)
+
+### Dashboard
+
+![FinTrack Dashboard](screenshots/dashboard.png)
+
+### Transactions
+
+![FinTrack Transactions](screenshots/transactions.png)
+
+### Budgets
+
+![FinTrack Budgets](screenshots/budgets.png)
+
+### Reports
+
+![FinTrack Reports](screenshots/reports.png)
+
+### Profile
+
+![FinTrack Profile](screenshots/profile.png)
+
+## 11. Known Limitations and Future Improvements
 
 The following improvements can be considered in future versions:
 
@@ -315,7 +356,6 @@ The following improvements can be considered in future versions:
 - Improve server-side input validation.
 - Deploy the application to a cloud platform.
 
-
 ---
 
 **Project Name:** FinTrack
@@ -325,3 +365,5 @@ The following improvements can be considered in future versions:
 **Project Type:** Full Stack Web Application
 
 **Purpose:** Personal Finance Management
+
+**GitHub Repository:** https://github.com/sandhya-4321/FinTrack
